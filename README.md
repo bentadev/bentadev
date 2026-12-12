@@ -1,16 +1,256 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**bentadev/bentadev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/foto.png" width="160" alt="Foto de Martín Bentancor" />
 
-Here are some ideas to get you started:
+# Martín Bentancor
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**Analista de Datos · Ciencia de Datos e IA · Full Stack MERN**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=600&height=45&lines=%24+Limpio+y+analizo+datos+con+Python+y+SQL;%24+Construyo+dashboards+en+Power+BI+y+Looker;%24+Entreno+modelos+de+Machine+Learning;%24+Busco+mi+primer+rol+Trainee+%2F+Junior" alt="Analista de datos: Python, SQL, dashboards y Machine Learning. Busco rol Trainee o Junior." />
+
+`📍 Buenos Aires, Argentina` &nbsp; `🟢 Disponible para Trainee / Junior` &nbsp; `💼 Proyectos freelance`
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/martin-bentancor)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bentancormartin1@gmail.com)
+
+<img src="./assets/stack.svg" width="100%" alt="Stack: Python, Pandas, SQL, Power BI, React, Node.js y más" />
+
+</div>
+
+---
+
+## 01. Sobre mí
+
+- 🎓 Estudiante avanzado de la **Tecnicatura Superior en Ciencia de Datos e IA** (IFTS Nº33, 2025–2027).
+- 💻 **Full Stack Developer certificado** por el ITBA (stack MERN).
+- 🔄 Me interesa el recorrido completo: del dato crudo al tablero o la app que alguien usa para decidir.
+
+---
+
+## 02. Stack tecnológico
+
+**Ciencia de Datos e IA 🤖**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+
+**Bases de datos y BI 📊**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI_(DAX,_Power_Query)-F2C811?style=flat-square)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+
+**Desarrollo web (MERN) 🌐**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404040?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white)
+
+**Herramientas 🧰**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+
+---
+
+## 03. Experiencia práctica
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/preinscripciones.jpg" alt="Tablero de preinscripciones en Power BI" />
+<h3>🏛️ Analista de Datos</h3>
+<p><b>Ministerio de Educación del GCABA</b><br>Práctica profesionalizante · oct–dic 2025</p>
+<ul>
+<li>🧹 EDA y limpieza con Power Query de más de 28.000 registros</li>
+<li>📊 Tablero en Power BI con medidas DAX y filtros</li>
+<li>🤝 Diseño y validación en equipo</li>
+</ul>
+<p><a href="https://github.com/bentadev/data-analytics-dashboards/tree/main/preinscripciones-power-bi">📂 Ver el proyecto</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/muebleria.jpg" alt="Mueblería Hermanos Jota" />
+<h3>🛍️ E-commerce Hermanos Jota</h3>
+<p><b>Certificación Full Stack, ITBA</b><br>Proyecto final en equipo · ago–nov 2026</p>
+<ul>
+<li>⚛️ Frontend en React y API REST con Node.js y Express</li>
+<li>🔐 Login con JWT, pedidos y panel de administración</li>
+<li>☁️ Desplegado con Vercel, Render y MongoDB Atlas</li>
+</ul>
+<p><a href="https://muebleriahermanosjota-orpin.vercel.app">🌐 Ver en vivo</a> · <a href="https://github.com/1devLion/muebleria_hermanos_jota">📂 Código</a></p>
+</td>
+</tr>
+</table>
+
+---
+
+## 04. Proyectos destacados
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🛒 Segmentación de clientes</h3>
+<p><code>RFM</code> <code>K-Means</code> <code>Plotly</code></p>
+<ul>
+<li>📦 536.350 registros de ventas</li>
+<li>👥 4.692 clientes en 4 segmentos</li>
+<li>💰 El 20% genera el 65% de los ingresos</li>
+</ul>
+<p><a href="https://github.com/bentadev/segmentacion-clientes-kmeans">📂 Repositorio</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🏙️ Precios de Airbnb en Madrid</h3>
+<p><code>Random Forest</code> <code>scikit-learn</code></p>
+<ul>
+<li>🧹 En equipo; mi parte: transformación de datos</li>
+<li>📦 25.000 alojamientos analizados, 13.157 usados en el modelo</li>
+<li>🎯 R² 64% · MAE 17,40 €</li>
+</ul>
+<p><a href="https://github.com/bentadev/airbnb-madrid-prediccion-precios">📂 Repositorio</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏥 OSPeCon: tablero y DW de salud</h3>
+<p><code>MySQL</code> <code>Kimball</code> <code>Looker Studio</code></p>
+<ul>
+<li>🧱 Modelo dimensional en constelación</li>
+<li>📈 KPIs de turnos, esperas y recetas QR</li>
+<li>🧪 Proyecto en equipo con datos simulados</li>
+</ul>
+<p><a href="https://github.com/bentadev/ospecon-healthcare-bi-dashboard">📂 Repositorio</a> · <a href="https://datastudio.google.com/reporting/436d9771-f5bd-4a58-85e5-0e81d2ac7f9f">📊 Ver tablero</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🦺 Detección de cascos</h3>
+<p><code>CNN</code> <code>TensorFlow</code> <code>Keras</code></p>
+<ul>
+<li>🖼️ Clasifica imágenes de obra: con o sin casco</li>
+<li>🤝 Proyecto en equipo, prueba de concepto</li>
+<li>🎯 75,56% de accuracy en test</li>
+</ul>
+<p><a href="https://github.com/bentadev/proyecto-cnn-cascos">📂 Repositorio</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📊 Dashboards de analítica</h3>
+<p><code>Power BI</code> <code>Looker Studio</code> <code>SQL</code></p>
+<ul>
+<li>🗂️ 5 tableros interactivos</li>
+<li>🏫 Educación, salud, transporte, inventario y compras</li>
+</ul>
+<p><a href="https://github.com/bentadev/data-analytics-dashboards">📂 Repositorio</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🪑 Mueblería Hermanos Jota</h3>
+<p><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code></p>
+<ul>
+<li>🛍️ E-commerce MERN en equipo</li>
+<li>🔐 Login con JWT y panel de administración</li>
+</ul>
+<p><a href="https://github.com/1devLion/muebleria_hermanos_jota">📂 Repositorio</a> · <a href="https://muebleriahermanosjota-orpin.vercel.app">🌐 Ver en vivo</a></p>
+</td>
+</tr>
+</table>
+
+---
+
+## 05. Formación y certificados
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="./assets/ifts.png" width="130" alt="IFTS 33" /><br>
+<b>🎓 Ciencia de Datos e IA</b><br>IFTS Nº33<br><sub>2025–2027 · En curso</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="./assets/itba.png" width="130" alt="ITBA" /><br>
+<b>💻 Full Stack Developer</b><br>ITBA · 306 horas<br><sub>2026 · Finalizado</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="./assets/aws.png" width="130" alt="Insignia AWS Academy Cloud Foundations" /><br>
+<b>☁️ Cloud Foundations</b><br>AWS Academy Graduate<br><sub>Insignia de formación</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📚 Qué estudié y estoy estudiando</b></summary>
+<br>
+
+- 📐 Estadística, minería de datos y bases de datos relacionales.
+- 🧠 Machine learning, visión por computadora y NLP.
+- 🚀 Stack MERN, APIs REST, despliegue y metodologías ágiles.
+
+</details>
+
+---
+
+## 06. Servicios freelance
+
+<table>
+<tr><th>Servicio</th><th>Qué incluye</th><th>Con qué</th><th>Ejemplo</th></tr>
+<tr>
+<td>🔍 <b>Análisis de datos</b></td>
+<td>Limpieza, exploración e informe con conclusiones</td>
+<td>Python, SQL</td>
+<td><a href="https://github.com/bentadev/segmentacion-clientes-kmeans">Ver</a></td>
+</tr>
+<tr>
+<td>📊 <b>Dashboards</b></td>
+<td>KPIs del negocio y tablero interactivo</td>
+<td>Power BI, Looker Studio</td>
+<td><a href="https://github.com/bentadev/data-analytics-dashboards">Ver</a></td>
+</tr>
+<tr>
+<td>🌐 <b>Desarrollo web</b></td>
+<td>Aplicación con usuarios, base de datos y despliegue</td>
+<td>MERN</td>
+<td><a href="https://muebleriahermanosjota-orpin.vercel.app">Ver</a></td>
+</tr>
+</table>
+
+---
+
+## 07. Estadísticas y contacto
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=bentadev&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&theme=github_dark" />
+  <img height="190" alt="Estadísticas de GitHub de bentadev" src="https://github-stats-extended.vercel.app/api?username=bentadev&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&theme=default" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=bentadev&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&hide_border=true&theme=github_dark" />
+  <img height="190" alt="Lenguajes más usados por bentadev" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bentadev&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&hide_border=true&theme=default" />
+</picture>
+
+<img src="./assets/historial.svg" width="100%" alt="Historial de contribuciones por año" />
+
+### 🤝 ¿Tenés una vacante o un proyecto con datos?
+
+[![LinkedIn](https://img.shields.io/badge/Conectemos_en_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/martin-bentancor)
+[![Email](https://img.shields.io/badge/bentancormartin1@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bentancormartin1@gmail.com)
+
+<!-- Freelance: reemplazá TU_URL y sacá las líneas de comentario
+[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](TU_URL)
+[![Workana](https://img.shields.io/badge/Workana-2F81F7?style=for-the-badge)](TU_URL)
 -->
+
+</div>
