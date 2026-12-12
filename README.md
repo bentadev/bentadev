@@ -11,7 +11,7 @@
 `📍 Buenos Aires, Argentina` &nbsp; `🟢 Disponible para Trainee / Junior` &nbsp; `💼 Proyectos freelance`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/martin-bentancor)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bentancormartin1@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=bentancormartin1@gmail.com&su=Contacto%20desde%20GitHub)
 
 <img src="./assets/stack.svg" width="100%" alt="Stack: Python, Pandas, SQL, Power BI, React, Node.js y más" />
 
@@ -21,7 +21,7 @@
 
 ## 01. Sobre mí
 
-Soy Martín, de Buenos Aires. Estudio **Ciencia de Datos e IA** en el IFTS Nº33 y completé la certificación **Full Stack Developer** del ITBA. En mi práctica profesionalizante en el Ministerio de Educación del GCABA trabajé con más de 28.000 registros reales, desde la limpieza hasta un tablero en Power BI. Me gusta recorrer el camino completo: ordenar el dato, entender qué dice y mostrarlo en un dashboard o una aplicación que ayude a decidir.
+Soy Martín Bentancor, de Buenos Aires. Estudio la **Tecnicatura Superior en Ciencia de Datos e IA** en el IFTS Nº33 y completé la certificación **Full Stack Developer** del ITBA. Me gusta recorrer el camino completo: limpiar y ordenar el dato, analizarlo para entender qué dice y mostrarlo en un dashboard o una aplicación que ayude a decidir.
 
 - 🔎 **Busco:** mi primer rol Trainee / Junior en Datos o IA.
 - 🛠️ **Hago:** análisis de datos, dashboards y aplicaciones MERN.
@@ -159,19 +159,26 @@ Soy Martín, de Buenos Aires. Estudio **Ciencia de Datos e IA** en el IFTS Nº33
 <div align="center">
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
-<img src="./assets/ifts.png" width="130" alt="IFTS 33" /><br>
-<b>🎓 Ciencia de Datos e IA</b><br>IFTS Nº33<br><sub>2025–2027 · En curso</sub>
+<td width="270" align="center" valign="top">
+<img src="./assets/ifts.png" width="130" height="130" alt="IFTS 33" /><br>
+<b>🎓 Datos e IA</b><br>
+IFTS Nº33<br>
+<sub>2025–2027 · En curso</sub><br>
+<a href="https://github.com/bentadev?tab=repositories">📂 Ver trabajos</a>
 </td>
-<td width="33%" align="center" valign="top">
-<img src="./assets/itba.png" width="130" alt="ITBA" /><br>
-<b>💻 Full Stack Developer</b><br>ITBA · 306 horas<br><sub>2026 · Finalizado</sub><br>
+<td width="270" align="center" valign="top">
+<img src="./assets/itba.png" width="130" height="130" alt="ITBA" /><br>
+<b>💻 Full Stack</b><br>
+ITBA · 306 horas<br>
+<sub>2026 · Finalizado</sub><br>
 <a href="https://view.pok.tech/c/6430b6ca-fd33-4fa9-ae57-962ce2459d68">🔗 Ver certificado</a>
 </td>
-<td width="33%" align="center" valign="top">
-<a href="https://www.credly.com/badges/1b8b7c14-4dea-4b03-acd0-f47bb0bf7dfb"><img src="./assets/aws.png" width="130" alt="Insignia AWS Academy Cloud Foundations" /></a><br>
-<b>☁️ Cloud Foundations</b><br>AWS Academy Graduate<br><sub>Insignia de formación</sub><br>
-<a href="https://www.credly.com/badges/1b8b7c14-4dea-4b03-acd0-f47bb0bf7dfb">🔗 Verificar en Credly</a>
+<td width="270" align="center" valign="top">
+<a href="https://www.credly.com/badges/1b8b7c14-4dea-4b03-acd0-f47bb0bf7dfb"><img src="./assets/aws.png" width="130" height="130" alt="AWS Academy Cloud Foundations" /></a><br>
+<b>☁️ Cloud Foundations</b><br>
+AWS Academy<br>
+<sub>Insignia de formación</sub><br>
+<a href="https://www.credly.com/badges/1b8b7c14-4dea-4b03-acd0-f47bb0bf7dfb">🔗 Ver en Credly</a>
 </td>
 </tr>
 </table>
@@ -207,7 +214,7 @@ Soy Martín, de Buenos Aires. Estudio **Ciencia de Datos e IA** en el IFTS Nº33
 ✅ Informe con conclusiones</p>
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square" alt="Pandas" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" /></p>
 <p><a href="https://github.com/bentadev/segmentacion-clientes-kmeans">👀 Ver ejemplo</a></p>
-<a href="mailto:bentancormartin1@gmail.com?subject=Consulta%20analisis%20de%20datos"><img src="https://img.shields.io/badge/Consultar-2F81F7?style=for-the-badge" alt="Consultar" /></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bentancormartin1@gmail.com&amp;su=Consulta%20analisis%20de%20datos"><img src="https://img.shields.io/badge/Consultar-2F81F7?style=for-the-badge" alt="Consultar" /></a>
 </td>
 <td width="33%" align="center" valign="top">
 <h3>📊 Dashboards</h3>
@@ -219,7 +226,7 @@ Soy Martín, de Buenos Aires. Estudio **Ciencia de Datos e IA** en el IFTS Nº33
 ✅ Tablero con filtros</p>
 <p><img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square" alt="Power BI" /> <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square" alt="Looker Studio" /> <img src="https://img.shields.io/badge/Power_Query-217346?style=flat-square" alt="Power Query" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" alt="MySQL" /></p>
 <p><a href="https://github.com/bentadev/data-analytics-dashboards">👀 Ver ejemplo</a></p>
-<a href="mailto:bentancormartin1@gmail.com?subject=Consulta%20dashboard"><img src="https://img.shields.io/badge/Consultar-2F81F7?style=for-the-badge" alt="Consultar" /></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bentancormartin1@gmail.com&amp;su=Consulta%20dashboard"><img src="https://img.shields.io/badge/Consultar-2F81F7?style=for-the-badge" alt="Consultar" /></a>
 </td>
 <td width="33%" align="center" valign="top">
 <h3>🌐 Desarrollo web</h3>
@@ -231,7 +238,7 @@ Soy Martín, de Buenos Aires. Estudio **Ciencia de Datos e IA** en el IFTS Nº33
 ✅ Despliegue en la nube</p>
 <p><img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square" alt="MongoDB" /> <img src="https://img.shields.io/badge/Express-404040?style=flat-square" alt="Express" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square" alt="Node.js" /></p>
 <p><a href="https://muebleriahermanosjota-orpin.vercel.app">👀 Ver ejemplo</a></p>
-<a href="mailto:bentancormartin1@gmail.com?subject=Consulta%20desarrollo%20web"><img src="https://img.shields.io/badge/Consultar-2F81F7?style=for-the-badge" alt="Consultar" /></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bentancormartin1@gmail.com&amp;su=Consulta%20desarrollo%20web"><img src="https://img.shields.io/badge/Consultar-2F81F7?style=for-the-badge" alt="Consultar" /></a>
 </td>
 </tr>
 </table>
@@ -242,25 +249,19 @@ Soy Martín, de Buenos Aires. Estudio **Ciencia de Datos e IA** en el IFTS Nº33
 ## 07. Estadísticas y contacto
 
 <div align="center">
-<table>
-<tr><th>Lenguaje</th><th>Para qué lo uso</th><th>Dónde verlo</th></tr>
-<tr><td>🐍 <b>Python</b></td><td>Limpieza, análisis y Machine Learning</td><td><a href="https://github.com/bentadev/segmentacion-clientes-kmeans">Segmentación</a></td></tr>
-<tr><td>🗄️ <b>SQL</b></td><td>Consultas y modelado de datos</td><td><a href="https://github.com/bentadev/ospecon-healthcare-bi-dashboard">OSPeCon</a></td></tr>
-<tr><td>📐 <b>DAX</b></td><td>Medidas en Power BI</td><td><a href="https://github.com/bentadev/data-analytics-dashboards">Dashboards</a></td></tr>
-<tr><td>⚡ <b>JavaScript</b></td><td>Frontend y backend con React y Node.js</td><td><a href="https://github.com/1devLion/muebleria_hermanos_jota">Mueblería</a></td></tr>
-<tr><td>🎨 <b>HTML y CSS</b></td><td>Interfaces web</td><td><a href="https://muebleriahermanosjota-orpin.vercel.app">Sitio en vivo</a></td></tr>
-</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=bentadev&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&theme=github_dark" />
+  <img height="190" alt="Estadísticas de GitHub de bentadev" src="https://github-stats-extended.vercel.app/api?username=bentadev&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&theme=default" />
+</picture>
+
+<img src="./assets/lenguajes.svg" width="100%" alt="Lenguajes de mis repositorios y del proyecto en equipo" />
 
 <img src="./assets/historial.svg" width="100%" alt="Actividad histórica en GitHub: totales, tipo de contribución y evolución por año" />
 
 ### 🤝 ¿Tenés una vacante o un proyecto con datos?
 
 [![LinkedIn](https://img.shields.io/badge/Conectemos_en_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/martin-bentancor)
-[![Email](https://img.shields.io/badge/bentancormartin1@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bentancormartin1@gmail.com)
-
-<!-- Freelance: reemplazá TU_URL y sacá las líneas de comentario
-[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](TU_URL)
-[![Workana](https://img.shields.io/badge/Workana-2F81F7?style=for-the-badge)](TU_URL)
--->
+[![Email](https://img.shields.io/badge/bentancormartin1@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=bentancormartin1@gmail.com&su=Contacto%20desde%20GitHub)
 
 </div>

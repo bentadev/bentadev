@@ -1,4 +1,4 @@
-"""Genera assets/historial.svg con la actividad de GitHub desde el primer año."""
+"""Genera las tarjetas de actividad y lenguajes del perfil."""
 import json, os, urllib.request
 from datetime import date, timedelta
 
@@ -13,7 +13,7 @@ def gql(query, **variables):
     res = json.load(urllib.request.urlopen(req))
     if "errors" in res:
         raise SystemExit(res["errors"])  # si falla, se conserva la imagen anterior
-    return res["data"]["user"]
+    return res["data"]
 
 KINDS = [("Commits", "totalCommitContributions"), ("Issues", "totalIssueContributions"),
          ("Pull requests", "totalPullRequestContributions"),
@@ -22,13 +22,14 @@ KINDS = [("Commits", "totalCommitContributions"), ("Issues", "totalIssueContribu
 def fetch():
     info = gql("""query($u:String!){user(login:$u){
       contributionsCollection{contributionYears}
-      repositories(privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){totalCount}}}""", u=USER)
+      repositories(privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){totalCount}}}""", u=USER)["user"]
     days, kinds = {}, {key: 0 for _, key in KINDS}
     for year in info["contributionsCollection"]["contributionYears"]:
         col = gql("""query($u:String!,$f:DateTime!,$t:DateTime!){user(login:$u){
           contributionsCollection(from:$f,to:$t){""" + " ".join(kinds) + """
           contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}""",
-          u=USER, f=f"{year}-01-01T00:00:00Z", t=f"{year}-12-31T23:59:59Z")["contributionsCollection"]
+          u=USER, f=f"{year}-01-01T00:00:00Z",
+          t=f"{year}-12-31T23:59:59Z")["user"]["contributionsCollection"]
         for key in kinds:
             kinds[key] += col[key]
         for week in col["contributionCalendar"]["weeks"]:
@@ -87,7 +88,57 @@ def render(days, kinds, repos):
                 text(435 + width, y + 13, value, 13, anchor="start")]
     return "".join(svg) + "</svg>"
 
+# Repos de otras cuentas en los que participé
+EXTRA = ["1devLion/muebleria_hermanos_jota"]
+
+def fetch_languages():
+    fields = "nameWithOwner languages(first:20){edges{size node{name color}}}"
+    extra = " ".join(
+        f'x{i}: repository(owner:"{r.split("/")[0]}", name:"{r.split("/")[1]}"){{{fields}}}'
+        for i, r in enumerate(EXTRA))
+    data = gql(f"""query($u:String!){{ {extra} user(login:$u){{
+      repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){{nodes{{{fields}}}}}
+      repositoriesContributedTo(first:50,includeUserRepositories:false,
+        contributionTypes:[COMMIT,PULL_REQUEST]){{nodes{{{fields}}}}}}}}}""", u=USER)
+    user = data.pop("user")
+    repos = (user["repositories"]["nodes"] + user["repositoriesContributedTo"]["nodes"]
+             + list(data.values()))
+    result = {}
+    for repo in repos:
+        if repo and repo["nameWithOwner"].lower() != f"{USER}/{USER}".lower():
+            result[repo["nameWithOwner"]] = {
+                e["node"]["name"]: (e["size"], e["node"]["color"] or "#8B949E")
+                for e in repo["languages"]["edges"]}
+    return result
+
+def render_languages(repos):
+    """Cada repositorio pesa lo mismo, así los notebooks no tapan al resto."""
+    share, colors = {}, {}
+    for langs in repos.values():
+        total = sum(size for size, _ in langs.values())
+        for name, (size, color) in langs.items():
+            share[name] = share.get(name, 0) + size / total
+            colors[name] = color
+    top = sorted(share.items(), key=lambda item: -item[1])[:8]
+    whole = sum(value for _, value in top) or 1
+    height = 100 + 28 * ((len(top) + 1) // 2)
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="700" height="{height}" viewBox="0 0 700 {height}" font-family="Segoe UI,Arial,sans-serif">',
+           f'<rect x="1" y="1" width="698" height="{height-2}" rx="12" fill="#0D1117" stroke="#30363D"/>',
+           text(350, 34, "Lenguajes más usados", 16, "#58A6FF", weight=600)]
+    x = 30
+    for name, value in top:
+        width = 640 * value / whole
+        svg.append(f'<rect x="{x:.1f}" y="52" width="{width:.1f}" height="12" fill="{colors[name]}"/>')
+        x += width
+    for i, (name, value) in enumerate(top):
+        cx, cy = 40 + (i % 2) * 330, 92 + (i // 2) * 28
+        svg.append(f'<circle cx="{cx}" cy="{cy-5}" r="6" fill="{colors[name]}"/>')
+        svg.append(text(cx + 16, cy, f"{name} {100 * value / whole:.1f}%", 14, "#E6EDF3", "start"))
+    return "".join(svg) + "</svg>"
+
 if __name__ == "__main__":
     svg = render(*fetch())
     with open("assets/historial.svg", "w", encoding="utf-8") as f:
         f.write(svg)
+    with open("assets/lenguajes.svg", "w", encoding="utf-8") as f:
+        f.write(render_languages(fetch_languages()))
